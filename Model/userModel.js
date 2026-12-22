@@ -23,6 +23,8 @@ const userSchema = new mongoose.Schema({
         type: String,
         enum: ['Male', 'Female', 'Other'],
     }
-});
+}
+{timestamps: true}
+);
 
 module.exports = mongoose.model('User', userSchema);
